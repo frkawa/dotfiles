@@ -1,7 +1,11 @@
 {
+  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "python3 ~/.claude/scripts/status_line/statusline.py"
   },
-  "language": "日本語"
+  "language": "日本語",
+  "tui": "fullscreen",
+  "remoteControlAtStartup": true,
+  "agentPushNotifEnabled": true
 }

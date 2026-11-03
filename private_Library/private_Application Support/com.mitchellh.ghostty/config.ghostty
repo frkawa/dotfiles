@@ -2,4 +2,11 @@
 theme = Arthur
 
 # 背景を透過
-background-opacity = 0.5
+background-opacity = 0.9
+
+# 分割ペインの区切り線に色をつける
+split-divider-color = #e5a50a
+
+
+# 透過した背景をぼかす
+background-blur = true
