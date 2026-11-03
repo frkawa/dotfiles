@@ -15,6 +15,9 @@ source ${ZIM_HOME}/init.zsh
 
 # --- Zim のインストール時の初期セットアップ END ---
 
+# Zim が NO_CLOBBER を有効にするため、>> での新規ファイル作成は許可する（cmux の履歴保存に必要）
+setopt APPEND_CREATE
+
 # 一部エイリアスは Zimfw と干渉する（ex. ll）。オリジナルで定義を優先するために後ろに定義
 alias ll='ls -la'
 alias gcm='git commit -m'
@@ -33,4 +36,6 @@ alias cm='chezmoi'
 
 # Starship の init。Zim より優先するために後ろに定義
 eval "$(starship init zsh)"
+
+eval "$(rbenv init - zsh)"
 
