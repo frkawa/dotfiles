@@ -37,5 +37,8 @@ alias cm='chezmoi'
 # Starship の init。Zim より優先するために後ろに定義
 eval "$(starship init zsh)"
 
-eval "$(rbenv init - zsh)"
+# rbenv を入れていない環境（会社PCなど。Ruby は mise で管理）ではスキップする
+if command -v rbenv >/dev/null 2>&1; then
+  eval "$(rbenv init - zsh)"
+fi
 
