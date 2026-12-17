@@ -14,6 +14,7 @@ chezmoi の規則に従い、ファイル名をプレフィックスでエンコ
 |---|---|
 | `dot_zshrc` | `~/.zshrc` |
 | `dot_zimrc` | `~/.zimrc` |
+| `dot_gitconfig` | `~/.gitconfig`（末尾で管理外の `~/.gitconfig.local` を読み込む。マシン固有の設定はそちらに書く） |
 | `private_dot_config/starship.toml` | `~/.config/starship.toml` |
 | `private_dot_config/mise/config.toml` | `~/.config/mise/config.toml` |
 | `private_dot_config/private_karabiner/private_karabiner.json` | `~/.config/karabiner/karabiner.json` |

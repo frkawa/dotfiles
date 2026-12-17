@@ -1,0 +1,5 @@
+[user]
+	name = frkawa
+	email = k.f.kntn@gmail.com
+[include]
+	path = ~/.gitconfig.local
