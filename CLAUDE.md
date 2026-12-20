@@ -23,6 +23,8 @@ chezmoi の規則に従い、ファイル名をプレフィックスでエンコ
 | `dot_claude/settings.json` | `~/.claude/settings.json` |
 | `dot_claude/scripts/status_line/executable_statusline.py` | `~/.claude/scripts/status_line/statusline.py` |
 | `dot_claude/skills/commit/SKILL.md` | `~/.claude/skills/commit/SKILL.md` |
+| `vscode-extensions.txt` | 展開なし（`.chezmoiignore` で除外）。VS Code 拡張機能の一覧。個人PCで `code --list-extensions` から書き出したもの |
+| `run_onchange_install-vscode-extensions.sh.tmpl` | 展開なし。`vscode-extensions.txt` が変わったときだけ `chezmoi apply` で実行され、一覧の拡張機能を `code --install-extension` でインストールする |
 
 ## chezmoi 運用方針
 

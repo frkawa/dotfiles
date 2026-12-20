@@ -1,0 +1,12 @@
+#!/bin/sh
+# vscode-extensions.txt hash: {{ include "vscode-extensions.txt" | sha256sum }}
+set -eu
+if ! command -v code >/dev/null 2>&1; then
+  echo "code コマンドが見つからないため VS Code 拡張機能のインストールをスキップします"
+  exit 0
+fi
+{{ range (include "vscode-extensions.txt" | splitList "\n") -}}
+{{ if trim . -}}
+code --install-extension {{ trim . | quote }}
+{{ end -}}
+{{ end -}}

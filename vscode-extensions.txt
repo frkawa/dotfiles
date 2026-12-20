@@ -1,0 +1,4 @@
+ms-ceintl.vscode-language-pack-ja
+oderwat.indent-rainbow
+pkief.material-icon-theme
+tamasfe.even-better-toml
