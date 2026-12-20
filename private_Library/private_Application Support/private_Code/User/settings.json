@@ -13,5 +13,8 @@
     },
     "workbench.iconTheme": "material-icon-theme",
     "window.title": "${rootName}${separator}${activeEditorShort}${separator}${appName}",
-    "editor.wordWrap": "on"
+    "editor.wordWrap": "on",
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    }
 }

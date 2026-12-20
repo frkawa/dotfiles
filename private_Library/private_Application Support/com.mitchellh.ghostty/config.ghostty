@@ -10,3 +10,6 @@ split-divider-color = #e5a50a
 
 # 透過した背景をぼかす
 background-blur = true
+
+# Cmd+Enter をフルスクリーン切り替えに使わず、アプリ（Claude Code の送信）に渡す
+keybind = cmd+enter=unbind
